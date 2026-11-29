@@ -170,6 +170,6 @@ public class Api
 
         await ctx.Repository.UpdateSystem(ctx.System.Id, new SystemPatch { WebhookUrl = newUrl, WebhookToken = newToken });
 
-        await ctx.Reply($"{Emojis.Success} Successfully the new webhook URL for your system.");
+        await ctx.Reply($"{Emojis.Success} Successfully set the new webhook URL for your system.");
     }
 }
